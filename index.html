@@ -26,6 +26,17 @@
   .info a { display: inline-block; padding: 6px 12px; border-radius: 8px; background: #2563eb; color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; }
   .info code { display: block; margin-top: 8px; font-size: 11px; color: #6b7280; word-break: break-all; }
   footer { text-align: center; color: #6b7280; font-size: 12px; padding-bottom: 24px; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); }
+  @media (max-width: 480px) {
+    header { flex-wrap: wrap; padding: 16px; gap: 12px; }
+    header .qr { width: 72px; height: 72px; }
+    header h1 { font-size: 24px; }
+    header button { display: none; }
+    main { padding: 4px 10px 32px; }
+    .card { gap: 10px; padding: 10px; }
+    .card .qr { width: 104px; height: 104px; }
+    .info h3 { font-size: 16px; }
+  }
   @media print {
     body { background: #fff; }
     header { background: #fff; color: #000; border-bottom: 2px solid #000; padding: 0 0 10px; }
