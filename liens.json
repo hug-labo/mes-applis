@@ -1,0 +1,32 @@
+{
+  "titre": "Mes applis",
+  "page": "https://hug-labo.github.io/mes-applis/",
+  "sections": [
+    {
+      "titre": "Applis Android (APK)",
+      "note": "Sur le téléphone : scanner, télécharger, puis autoriser l'installation depuis le navigateur.",
+      "liens": [
+        { "nom": "Solex Émetteur", "detail": "Émetteur GPS pour Solex Live", "url": "https://github.com/hug-labo/mes-applis/releases/download/apps/solex-emetteur.apk" },
+        { "nom": "Golf Scorecard", "detail": "Lecture des cartes de score (OCR)", "url": "https://github.com/hug-labo/mes-applis/releases/download/apps/golf-scorecard.apk" },
+        { "nom": "Solex Tracking bêta 1.2", "detail": "Ancienne appli de suivi Solex", "url": "https://github.com/hug-labo/mes-applis/releases/download/apps/solex-tracking-beta.apk" }
+      ]
+    },
+    {
+      "titre": "Applis web",
+      "liens": [
+        { "nom": "Solex Live", "detail": "Chrono, carte et stand", "url": "https://solex-live.onrender.com" },
+        { "nom": "Golf Bourges – suivi", "detail": "Suivi des parties", "url": "https://golfbourges-suivi.onrender.com" },
+        { "nom": "Solex Tracker", "detail": "Ancienne version", "url": "https://solex-tracker.onrender.com" },
+        { "nom": "Solex Tracker v2", "detail": "Ancienne version", "url": "https://solex-tracker-v2.onrender.com" }
+      ]
+    },
+    {
+      "titre": "Administration",
+      "liens": [
+        { "nom": "GitHub", "detail": "Code des applis", "url": "https://github.com/hug-labo" },
+        { "nom": "Render", "detail": "Hébergement des sites", "url": "https://dashboard.render.com" },
+        { "nom": "Supabase", "detail": "Base de données Solex Live", "url": "https://supabase.com/dashboard/project/cashormlaqzfkuwscusv" }
+      ]
+    }
+  ]
+}
