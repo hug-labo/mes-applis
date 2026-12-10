@@ -7,6 +7,7 @@
       "note": "Sur le téléphone : scanner, télécharger, puis autoriser l'installation depuis le navigateur.",
       "liens": [
         { "nom": "Solex Émetteur", "detail": "Émetteur GPS pour Solex Live", "url": "https://github.com/hug-labo/mes-applis/releases/download/apps/solex-emetteur.apk" },
+        { "nom": "Golf Joueur", "detail": "Partage la position du groupe pour Golf Suivi", "url": "https://github.com/hug-labo/mes-applis/releases/download/apps/golf-joueur.apk" },
         { "nom": "Golf Scorecard", "detail": "Lecture des cartes de score (OCR)", "url": "https://github.com/hug-labo/mes-applis/releases/download/apps/golf-scorecard.apk" },
         { "nom": "Solex Tracking bêta 1.2", "detail": "Ancienne appli de suivi Solex", "url": "https://github.com/hug-labo/mes-applis/releases/download/apps/solex-tracking-beta.apk" }
       ]
