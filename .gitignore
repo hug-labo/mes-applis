@@ -1,0 +1,14 @@
+# Secrets : ne jamais publier
+.env
+*.key
+
+# Fichiers générés
+node_modules/
+__pycache__/
+build/
+dist/
+*.log
+
+# Windows
+Thumbs.db
+desktop.ini
