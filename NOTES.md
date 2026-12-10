@@ -5,6 +5,4 @@
 
 ## Décisions
 - 2026-12-10 : dossier suivi par git et relié au dépôt GitHub hug-labo/mes-applis.
-
-## À savoir
-- `generer.cjs` utilise la bibliothèque `qrcode-generator` du dossier `..\solex-live\node_modules`. Si ce dossier disparaît, lancer `npm install qrcode-generator` ici et adapter le chemin dans le script.
+- 2026-12-10 : mes-applis devient autonome. `qrcode-generator` (1.4.4) est installé ici (`package.json`), et `generer.cjs` ne dépend plus du dossier solex-live. La page générée reste identique.

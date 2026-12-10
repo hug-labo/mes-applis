@@ -1,8 +1,9 @@
 // Génère index.html (QR codes en SVG intégrés, aucune dépendance au chargement).
 // Usage : node generer.cjs   (après modification de liens.json)
+// Première fois sur un PC : lancer « npm install » dans ce dossier.
 const fs = require('fs');
 const path = require('path');
-const qrcode = require(path.join(__dirname, '..', 'solex-live', 'node_modules', 'qrcode-generator'));
+const qrcode = require('qrcode-generator');
 
 const data = JSON.parse(fs.readFileSync(path.join(__dirname, 'liens.json'), 'utf8'));
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

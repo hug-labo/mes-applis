@@ -5,6 +5,7 @@ Page d'accueil avec les liens et les QR codes vers mes applis : APK Android, sit
 Page en ligne : https://hug-labo.github.io/mes-applis/
 
 ## Mettre à jour la page
+0. La première fois sur un PC : lancer `npm install` dans ce dossier, pour installer la bibliothèque des QR codes.
 1. Modifier `liens.json`.
 2. Lancer `node generer.cjs`, qui régénère `index.html` avec les QR codes intégrés.
 3. Envoyer sur GitHub.

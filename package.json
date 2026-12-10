@@ -1,0 +1,11 @@
+{
+  "name": "mes-applis",
+  "private": true,
+  "description": "Page d'accueil avec liens et QR codes vers mes applis",
+  "scripts": {
+    "generer": "node generer.cjs"
+  },
+  "dependencies": {
+    "qrcode-generator": "1.4.4"
+  }
+}
